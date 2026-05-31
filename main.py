@@ -1,8 +1,8 @@
 import pygame
 import sys
-from player import Player
-from load import show_loading
-from gui import show_menu
+from Scripts.player import Player
+from Scripts.load import show_loading
+from Scripts.gui import show_menu
 
 
 pygame.init()
